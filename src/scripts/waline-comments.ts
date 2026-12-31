@@ -9,7 +9,12 @@ class BlogComments extends HTMLElement {
 		const local = ["localhost", "127.0.0.1", "[::1]"].includes(
 			location.hostname,
 		);
-		if (allowed !== location.origin && !(allowed === "local" && local)) return;
+		if (
+			!allowed?.split(" ").includes(location.origin) &&
+			!(allowed === "local" && local)
+		) {
+			return;
+		}
 
 		this.hidden = false;
 		const retry = this.querySelector<HTMLButtonElement>(
