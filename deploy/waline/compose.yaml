@@ -11,8 +11,8 @@ services:
       SQLITE_PATH: /app/data
       JWT_TOKEN: "${JWT_TOKEN:?请先运行 ./init.sh 初始化本机密钥}"
       SITE_NAME: "poxiao's blog"
-      SITE_URL: https://blog.px-poxiao.cn
-      SECURE_DOMAINS: blog.px-poxiao.cn
+      SITE_URL: https://blog.poxiao.dev
+      SECURE_DOMAINS: blog.poxiao.dev,blog.px-poxiao.cn
       COMMENT_AUDIT: "false"
       # Waline 1.43.8 fetches an OAuth provider list even with guest-only comments.
       OAUTH_URL: "data:application/json,%7B%22services%22%3A%5B%5D%7D"
@@ -22,4 +22,4 @@ services:
       DISABLE_REGION: "true"
       DISABLE_AUTHOR_NOTIFY: "true"
       AVATAR_PROXY: "false"
-      GRAVATAR_STR: https://blog.px-poxiao.cn/waline-avatar.svg
+      GRAVATAR_STR: https://blog.poxiao.dev/waline-avatar.svg

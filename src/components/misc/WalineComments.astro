@@ -5,7 +5,10 @@ interface Props {
 	commentId: string;
 }
 
-const productionOrigins = ["https://blog.px-poxiao.cn", "https://blog.poxiao.dev"];
+const productionOrigins = [
+	"https://blog.poxiao.dev",
+	"https://blog.px-poxiao.cn",
+];
 const production =
 	productionOrigins.includes(Astro.site?.origin ?? "") &&
 	import.meta.env.BASE_URL === "/";

@@ -26,7 +26,7 @@ import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-cop
 
 // https://astro.build/config
 export default defineConfig({
-	site: process.env.ASTRO_SITE || "https://fuwari.vercel.app/",
+	site: process.env.ASTRO_SITE || "https://blog.poxiao.dev/",
 	base: process.env.ASTRO_BASE || "/",
 	trailingSlash: "always",
 	integrations: [
