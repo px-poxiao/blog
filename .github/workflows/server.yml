@@ -71,5 +71,5 @@ jobs:
           release="$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT-$GITHUB_SHA"
           ssh -T -i "$ssh_dir/key" -o IdentitiesOnly=yes -o BatchMode=yes \
             -o StrictHostKeyChecking=yes -o UserKnownHostsFile="$ssh_dir/known_hosts" \
-            -o ConnectTimeout=15 blog-deploy@38.76.215.165 "deploy $release" \
+            -o ConnectTimeout=15 blog-deploy@103.117.137.18 "deploy $release" \
             < "$RUNNER_TEMP/blog-dist.tar.gz"
